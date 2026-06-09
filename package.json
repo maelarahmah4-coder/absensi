@@ -1,0 +1,22 @@
+{
+  "name": "smart-attendance-campus",
+  "version": "1.0.0",
+  "description": "Sistem Absensi Kampus Modern dengan Deteksi Wajah Real-time",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "attendance",
+    "absensi",
+    "face-detection",
+    "campus",
+    "kampus"
+  ],
+  "author": "Smart Attendance Team",
+  "license": "MIT",
+  "dependencies": {
+    "face-api.js": "^0.22.2"
+  }
+}
